@@ -1,6 +1,6 @@
 # JC Digital Design Studio
 
-Estúdio de design digital e modelagem 3D. Este repositório reúne o portfólio da JC, com interfaces para a web e estudos de forma, materiais e iluminação.
+Estúdio de design digital e modelagem 3D. Criamos sites responsivos, plataformas web e modelos de cenários, peças e objetos. Este repositório reúne o portfólio da JC.
 
 **[Visite o portfólio](https://jcdigitalstudio.github.io/)**
 
@@ -15,6 +15,14 @@ Plataforma para negócios que atendem com hora marcada. O cliente escolhe o serv
 [Ver a captura do painel de reservas](assets/agenda-aurora-painel.webp) · As telas usam dados de demonstração.
 
 ## Modelagem 3D
+
+### Pampa Garage
+
+Seleção de modelos no Blender que reúne a oficina e a loja de autopeças, o bloco de motor 250-S e ferramentas de oficina.
+
+[![Render da oficina Pampa Garage com fachada verde e portão aberto](assets/pampa-oficina.webp)](https://jcdigitalstudio.github.io/#projetos)
+
+[Loja de autopeças](assets/pampa-autopecas.webp) · [Bloco de motor 250-S](assets/pampa-motor.webp) · [Ferramentas de oficina](assets/pampa-ferramentas.webp)
 
 ### Forma fluida
 

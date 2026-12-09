@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c1017">
-  <meta name="description" content="Portfólio da JC Digital Design Studio. Explore projetos de design digital e estudos de modelagem 3D.">
+  <meta name="description" content="Portfólio da JC Digital Design Studio. Sites responsivos, plataformas web e modelos 3D de cenários, peças e ferramentas.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="JC Digital Design Studio">
@@ -15,7 +15,7 @@
   <link rel="canonical" href="https://jcdigitalstudio.github.io/">
   <title>JC Digital Design Studio — Design digital e modelagem 3D</title>
   <link rel="icon" href="./assets/jc-icone.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css?v=instagram">
+  <link rel="stylesheet" href="./styles.css?v=projetos-pampa">
   <script src="./script.js?v=instagram" defer></script>
 </head>
 <body>
@@ -57,7 +57,13 @@
         <p class="sr-only" id="filter-status" role="status"></p>
         <div class="projects">
           <article class="project" data-category="digital">
-            <img class="project-image project-screenshot" src="./assets/agenda-aurora-reserva.webp" width="1280" height="1178" alt="Tela de agendamento do Studio Aurora com serviços, horários disponíveis e resumo da reserva" loading="lazy">
+            <div class="agenda-mockup">
+              <div class="mockup-device">
+                <div class="mockup-screen">
+                  <img class="project-image project-screenshot" src="./assets/agenda-aurora-reserva.webp" width="1280" height="1178" alt="Tela de agendamento do Studio Aurora com serviços, horários disponíveis e resumo da reserva" loading="lazy">
+                </div>
+              </div>
+            </div>
             <div class="project-caption">
               <h3>Agenda online · Studio Aurora</h3>
               <p class="project-category">Design digital · Plataforma de agendamento</p>
@@ -74,6 +80,42 @@
             <button class="project-open" type="button" aria-label="Ver detalhes de Agenda online · Studio Aurora" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
           </article>
           <article class="project" data-category="3d">
+            <img class="project-image" src="./assets/pampa-oficina.webp" width="1120" height="700" alt="Render da oficina Pampa Garage, com fachada verde, portão aberto e telhado inclinado" loading="lazy">
+            <div class="project-caption">
+              <h3>Oficina Pampa Garage</h3>
+              <p class="project-category">Modelagem 3D · Cenário</p>
+            </div>
+            <p class="project-description">Modelo de uma oficina para o projeto Pampa Garage. O portão aberto expõe parte do interior, enquanto o telhado inclinado e o revestimento metálico definem a silhueta da construção.</p>
+            <button class="project-open" type="button" aria-label="Ver detalhes de Oficina Pampa Garage" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="project" data-category="3d">
+            <img class="project-image" src="./assets/pampa-autopecas.webp" width="1120" height="700" alt="Render da loja de autopeças Pampa Garage com fachada vermelha e cobertura escura" loading="lazy">
+            <div class="project-caption">
+              <h3>Loja de autopeças Pampa Garage</h3>
+              <p class="project-category">Modelagem 3D · Cenário</p>
+            </div>
+            <p class="project-description">Edificação comercial do projeto Pampa Garage, modelada com marquise, vitrines e sinalização na fachada. O render em perspectiva mostra a entrada da loja e o volume lateral.</p>
+            <button class="project-open" type="button" aria-label="Ver detalhes de Loja de autopeças Pampa Garage" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="project" data-category="3d">
+            <img class="project-image" src="./assets/pampa-motor.webp" width="1120" height="700" alt="Render em perspectiva de um conjunto de motor 250-S com acabamento metálico" loading="lazy">
+            <div class="project-caption">
+              <h3>Bloco de motor 250-S</h3>
+              <p class="project-category">Modelagem 3D · Peça mecânica</p>
+            </div>
+            <p class="project-description">Estudo de uma peça automotiva com geometria detalhada. A iluminação lateral ajuda a ler as aberturas, os pontos de fixação e os diferentes volumes do conjunto.</p>
+            <button class="project-open" type="button" aria-label="Ver detalhes de Bloco de motor 250-S" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="project" data-category="3d">
+            <img class="project-image" src="./assets/pampa-ferramentas.webp" width="1120" height="700" alt="Render de um torquímetro, uma chave combinada e um soquete sobre fundo grafite" loading="lazy">
+            <div class="project-caption">
+              <h3>Ferramentas de oficina</h3>
+              <p class="project-category">Modelagem 3D · Objetos</p>
+            </div>
+            <p class="project-description">Composição com três modelos de oficina: torquímetro, chave combinada e soquete. A vista superior evidencia o formato de cada ferramenta e os detalhes das pontas e encaixes.</p>
+            <button class="project-open" type="button" aria-label="Ver detalhes de Ferramentas de oficina" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="project" data-category="3d">
             <img class="project-image" src="./assets/forma-fluida.webp" width="960" height="576" alt="Escultura verde-lima de curvas contínuas sobre um fundo verde-escuro" loading="lazy">
             <div class="project-caption">
               <h3>Forma fluida</h3>
@@ -86,11 +128,20 @@
       </section>
 
       <section class="about shell" id="estudio" aria-labelledby="about-title">
-        <h2 id="about-title">O estúdio</h2>
+        <div class="about-intro">
+          <h2 id="about-title">O estúdio</h2>
+          <p>A JC Digital Design Studio reúne criação de sites e modelagem 3D. Desenvolvemos interfaces para quem precisa apresentar um serviço, organizar informações ou facilitar uma tarefa online. No Blender, criamos modelos de ambientes, peças e objetos, com destaque para o universo automotivo do Pampa Garage.</p>
+        </div>
         <dl class="specialties">
-          <div><dt>Design digital</dt><dd>Interfaces e sites responsivos, com foco em tipografia, organização do conteúdo e navegação.</dd></div>
-          <div><dt>Modelagem 3D</dt><dd>Modelos e composições digitais com estudos de volume, materiais e iluminação.</dd></div>
+          <div><dt>Design digital</dt><dd>Sites institucionais, landing pages, portfólios e interfaces sob medida. Também desenvolvemos sites em parceria com agências que entregam os projetos sob suas próprias marcas.</dd></div>
+          <div><dt>Modelagem 3D</dt><dd>Cenários, edificações e objetos com atenção à silhueta e aos detalhes de construção. Os renders do portfólio mostram a geometria dos modelos sob diferentes materiais e condições de luz.</dd></div>
         </dl>
+        <div class="studio-process">
+          <h3>Como trabalhamos</h3>
+          <div><h4>Entender</h4><p>Definimos o objetivo do projeto, o público e as referências visuais.</p></div>
+          <div><h4>Desenvolver</h4><p>Estruturamos as páginas ou modelamos os elementos, conforme o que o projeto pede.</p></div>
+          <div><h4>Refinar</h4><p>Revisamos a navegação e a leitura no celular ou ajustamos materiais, enquadramento e luz no 3D.</p></div>
+        </div>
       </section>
     </div>
 
