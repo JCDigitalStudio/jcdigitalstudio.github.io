@@ -3,102 +3,98 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10111a">
+  <meta name="theme-color" content="#0c1017">
   <meta name="description" content="Portfólio da JC Digital Design Studio. Explore projetos de design digital e estudos de modelagem 3D.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="JC Digital Design Studio">
   <meta property="og:description" content="Portfólio de design digital, sites responsivos e modelagem 3D.">
   <meta property="og:url" content="https://jcdigitalstudio.github.io/">
-  <meta property="og:image" content="https://jcdigitalstudio.github.io/assets/forma-hero.webp">
-  <meta property="og:image:alt" content="Escultura de vidro roxo com curvas entrelaçadas e reflexos verde-lima">
+  <meta property="og:image" content="https://jcdigitalstudio.github.io/assets/jc-arte-instagram.webp">
+  <meta property="og:image:alt" content="Três janelas de vidro sobrepostas, iluminadas em azul e prata">
   <link rel="canonical" href="https://jcdigitalstudio.github.io/">
   <title>JC Digital Design Studio — Design digital e modelagem 3D</title>
-  <link rel="icon" href="./assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./script.js" defer></script>
+  <link rel="icon" href="./assets/jc-icone.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css?v=instagram">
+  <script src="./script.js?v=instagram" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header shell" id="inicio">
     <a class="brand" href="#inicio" aria-label="JC Digital Design Studio — início">
-      <span class="monogram" aria-hidden="true">JC</span>
-      <span class="brand-name" aria-hidden="true">JC Digital<br>Design Studio</span>
+      <img class="brand-mark" src="./assets/jc-marca.png" alt="" width="350" height="153">
+      <span class="brand-name" aria-hidden="true">JC Digital Design Studio</span>
     </a>
     <nav aria-label="Navegação principal">
       <a href="#projetos">Projetos</a>
       <a href="#estudio">Estúdio</a>
     </nav>
-    <a class="button button-outline" href="#contato">Contato <span aria-hidden="true">↗</span></a>
+    <a class="button button-accent" href="#contato">Contato</a>
   </header>
 
-  <main class="shell" id="conteudo">
-    <section class="hero" aria-labelledby="hero-title">
+  <main id="conteudo">
+    <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">Design que<br>ganha<br><em>forma.</em></h1>
-        <p>Design digital e modelagem 3D para dar forma a ideias.</p>
-        <a class="button button-accent" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a>
+        <h1 id="hero-title">Design digital<br>e modelagem<br><em>3D.</em></h1>
+        <p>Criamos sites responsivos, interfaces e modelos 3D para apresentar ideias e marcas na web.</p>
+        <a class="button button-accent" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a>
       </div>
       <figure class="hero-figure">
-        <img src="./assets/forma-hero.webp" alt="Escultura de vidro roxo com curvas entrelaçadas e reflexos verde-lima" width="1100" height="1078" fetchpriority="high">
-        <figcaption>Estudo visual do estúdio</figcaption>
+        <img src="./assets/jc-arte-instagram.webp" alt="Três janelas de vidro sobrepostas, iluminadas em azul e prata" width="620" height="620" fetchpriority="high">
       </figure>
     </section>
 
-    <section class="work" id="projetos" aria-labelledby="work-title">
-      <div class="work-heading">
-        <div>
-          <h2 id="work-title">Projetos<br>selecionados</h2>
-        </div>
-        <div class="filters" role="group" aria-label="Filtrar projetos" hidden>
-          <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
-          <button type="button" data-filter="3d" aria-pressed="false">Modelagem 3D</button>
-          <button type="button" data-filter="digital" aria-pressed="false">Design digital</button>
-        </div>
-      </div>
-      <p class="sr-only" id="filter-status" role="status"></p>
-      <div class="projects">
-        <article class="project" data-category="digital">
-          <img class="project-image project-screenshot" src="./assets/agenda-reserva.webp" width="1280" height="1178" alt="Tela de agendamento do Studio Aurora com serviços, horários disponíveis e resumo da reserva" loading="lazy">
-          <div class="project-caption">
-            <h3>Agenda online · Studio Aurora</h3>
-            <p class="project-category">Design digital · Plataforma de agendamento</p>
+    <div class="portfolio-band">
+      <section class="work shell" id="projetos" aria-labelledby="work-title">
+        <div class="work-heading">
+          <h2 id="work-title">Projetos selecionados</h2>
+          <div class="filters" role="group" aria-label="Filtrar projetos" hidden>
+            <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button type="button" data-filter="digital" aria-pressed="false">Design digital</button>
+            <button type="button" data-filter="3d" aria-pressed="false">Modelagem 3D</button>
           </div>
-          <p class="project-description">Uma agenda online para negócios que atendem com hora marcada. O cliente escolhe o serviço, o profissional e um horário disponível, com duração e preço visíveis antes de confirmar.</p>
-          <template class="project-case">
-            <h3>Da reserva à gestão da agenda</h3>
-            <p>O cliente recebe um código para consultar ou cancelar a reserva. No painel da empresa, a equipe pode buscar e filtrar reservas, configurar os horários de atendimento e vincular profissionais aos serviços.</p>
-            <figure>
-              <img src="./assets/agenda-painel.webp" width="1280" height="1042" alt="Painel da empresa com indicadores, filtros e duas reservas de demonstração" loading="lazy">
-              <figcaption>Painel de reservas com dados de demonstração.</figcaption>
-            </figure>
-          </template>
-          <button class="project-open" type="button" aria-label="Ver detalhes de Agenda online · Studio Aurora" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
-        </article>
-        <article class="project" data-category="3d">
-          <img class="project-image" src="./assets/forma-fluida.webp" width="960" height="576" alt="Escultura verde-lima de curvas contínuas sobre um fundo verde-escuro" loading="lazy">
-          <div class="project-caption">
-            <h3>Forma fluida</h3>
-            <p class="project-category">Modelagem 3D · Estudo conceitual</p>
-          </div>
-          <p class="project-description">Exploração de volume e movimento em uma escultura digital. A iluminação lateral destaca as curvas e o contraste entre a peça verde-lima e o fundo escuro.</p>
-          <button class="project-open" type="button" aria-label="Ver detalhes de Forma fluida" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
-        </article>
-      </div>
-    </section>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+        <div class="projects">
+          <article class="project" data-category="digital">
+            <img class="project-image project-screenshot" src="./assets/agenda-aurora-reserva.webp" width="1280" height="1178" alt="Tela de agendamento do Studio Aurora com serviços, horários disponíveis e resumo da reserva" loading="lazy">
+            <div class="project-caption">
+              <h3>Agenda online · Studio Aurora</h3>
+              <p class="project-category">Design digital · Plataforma de agendamento</p>
+            </div>
+            <p class="project-description">Uma agenda online para negócios que atendem com hora marcada. O cliente escolhe o serviço, o profissional e um horário disponível, com duração e preço visíveis antes de confirmar.</p>
+            <template class="project-case">
+              <h3>Da reserva à gestão da agenda</h3>
+              <p>O cliente recebe um código para consultar ou cancelar a reserva. No painel da empresa, a equipe pode buscar e filtrar reservas, configurar os horários de atendimento e vincular profissionais aos serviços.</p>
+              <figure>
+                <img src="./assets/agenda-aurora-painel.webp" width="1280" height="1042" alt="Painel da empresa com indicadores, filtros e duas reservas de demonstração" loading="lazy">
+                <figcaption>Painel de reservas com dados de demonstração.</figcaption>
+              </figure>
+            </template>
+            <button class="project-open" type="button" aria-label="Ver detalhes de Agenda online · Studio Aurora" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="project" data-category="3d">
+            <img class="project-image" src="./assets/forma-fluida.webp" width="960" height="576" alt="Escultura verde-lima de curvas contínuas sobre um fundo verde-escuro" loading="lazy">
+            <div class="project-caption">
+              <h3>Forma fluida</h3>
+              <p class="project-category">Modelagem 3D · Estudo conceitual</p>
+            </div>
+            <p class="project-description">Exploração de volume e movimento em uma escultura digital. A iluminação lateral destaca as curvas e o contraste entre a peça verde-lima e o fundo escuro.</p>
+            <button class="project-open" type="button" aria-label="Ver detalhes de Forma fluida" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+      </section>
 
-    <section class="about" id="estudio" aria-labelledby="about-title">
-      <h2 id="about-title">O estúdio</h2>
-      <div class="about-copy">
-        <p>A JC Digital Design Studio trabalha com design digital e modelagem 3D.</p>
+      <section class="about shell" id="estudio" aria-labelledby="about-title">
+        <h2 id="about-title">O estúdio</h2>
         <dl class="specialties">
           <div><dt>Design digital</dt><dd>Interfaces e sites responsivos, com foco em tipografia, organização do conteúdo e navegação.</dd></div>
           <div><dt>Modelagem 3D</dt><dd>Modelos e composições digitais com estudos de volume, materiais e iluminação.</dd></div>
         </dl>
-      </div>
-    </section>
+      </section>
+    </div>
 
-    <section class="contact" id="contato" aria-labelledby="contact-title">
+    <section class="contact shell" id="contato" aria-labelledby="contact-title">
       <div class="contact-band">
         <h2 id="contact-title">Vamos conversar?</h2>
         <!-- Para ativar o contato, preencha studioEmail em script.js conforme o README. -->
@@ -109,7 +105,10 @@
   </main>
 
   <footer class="site-footer shell">
-    <span class="brand-name">JC Digital<br>Design Studio</span>
+    <a class="brand" href="#inicio" aria-label="JC Digital Design Studio — início">
+      <img class="brand-mark" src="./assets/jc-marca.png" alt="" width="350" height="153">
+      <span class="brand-name" aria-hidden="true">JC Digital Design Studio</span>
+    </a>
     <div class="footer-links">
       <a href="https://github.com/JCDigitalStudio">GitHub <span aria-hidden="true">↗</span></a>
       <a href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>

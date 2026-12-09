@@ -10,9 +10,9 @@ Estúdio de design digital e modelagem 3D. Este repositório reúne o portfólio
 
 Plataforma para negócios que atendem com hora marcada. O cliente escolhe o serviço, o profissional e um horário disponível. A equipe acompanha as reservas em um painel com busca e filtros e pode configurar serviços, profissionais e horários de atendimento.
 
-[![Tela de agendamento com seleção de serviço, profissional e horário](assets/agenda-reserva.webp)](https://jcdigitalstudio.github.io/#projetos)
+[![Tela de agendamento com seleção de serviço, profissional e horário](assets/agenda-aurora-reserva.webp)](https://jcdigitalstudio.github.io/#projetos)
 
-[Ver a captura do painel de reservas](assets/agenda-painel.webp) · As telas usam dados de demonstração.
+[Ver a captura do painel de reservas](assets/agenda-aurora-painel.webp) · As telas usam dados de demonstração.
 
 ## Modelagem 3D
 
