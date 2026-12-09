@@ -12,11 +12,11 @@ Abra `index.html` com um duplo clique. Mantenha `styles.css`, `script.js` e a pa
 
 1. Salve as imagens dos seus projetos em `assets/`. Use WebP, JPG ou PNG.
 2. Em `index.html`, procure pela seção `id="projetos"`. Cada projeto está em um bloco `<article class="project">`. Troque a imagem, o texto alternativo (`alt`), o nome e a descrição. Atualize também o `aria-label` do botão de detalhes com o nome do projeto. Para adicionar um projeto, duplique um desses blocos.
-3. Mantenha `data-category="3d"` para modelagem 3D ou use `data-category="digital"` para design digital. Quando a galeria tiver seus trabalhos, ajuste o texto “Estudos conceituais” conforme o conteúdo.
+3. Mantenha `data-category="3d"` para modelagem 3D ou use `data-category="digital"` para design digital. Se o projeto precisar de detalhes adicionais, use o `<template class="project-case">` da agenda como exemplo.
 4. Para trocar a imagem de abertura, altere o `src` e o `alt` de `forma-hero.webp` em `index.html`.
 5. Em `script.js`, coloque seu e-mail profissional entre as aspas de `studioEmail`. O botão “Enviar e-mail” aparecerá na seção de contato. A versão inicial exibe “Canal de contato em breve”.
 
-As três imagens iniciais foram geradas para ilustrar a estrutura do portfólio. Os dois projetos são exemplos conceituais.
+As imagens de abertura e de Forma fluida ilustram estudos conceituais. As telas da agenda foram capturadas na aplicação com dados de demonstração.
 
 ## Publicar no GitHub Pages
 

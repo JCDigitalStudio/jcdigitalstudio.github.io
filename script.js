@@ -35,11 +35,13 @@ const dialogArt = dialog.querySelector('.dialog-art');
 const dialogTitle = dialog.querySelector('#dialog-title');
 const dialogCategory = dialog.querySelector('#dialog-category');
 const dialogDescription = dialog.querySelector('#dialog-description');
+const dialogCase = dialog.querySelector('.dialog-case');
 
 if (typeof dialog.showModal === 'function') {
   for (const project of projects) {
     const openButton = project.querySelector('.project-open');
     const description = project.querySelector('.project-description');
+    const caseStudy = project.querySelector('.project-case');
     openButton.addEventListener('click', () => {
       const image = project.querySelector('.project-image').cloneNode();
       image.loading = 'eager';
@@ -47,6 +49,9 @@ if (typeof dialog.showModal === 'function') {
       dialogTitle.textContent = project.querySelector('h3').textContent;
       dialogCategory.textContent = project.querySelector('.project-category').textContent;
       dialogDescription.textContent = description.textContent;
+      dialogCase.replaceChildren();
+      if (caseStudy) dialogCase.append(caseStudy.content.cloneNode(true));
+      dialogCase.hidden = !caseStudy;
       dialog.showModal();
     });
     description.hidden = true;

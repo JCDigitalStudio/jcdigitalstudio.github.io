@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10111a">
-  <meta name="description" content="Portfólio da JC Digital Design Studio. Explore estudos de design digital e modelagem 3D.">
+  <meta name="description" content="Portfólio da JC Digital Design Studio. Explore projetos de design digital e estudos de modelagem 3D.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="JC Digital Design Studio">
@@ -49,7 +49,6 @@
       <div class="work-heading">
         <div>
           <h2 id="work-title">Projetos<br>selecionados</h2>
-          <p>Estudos conceituais</p>
         </div>
         <div class="filters" role="group" aria-label="Filtrar projetos" hidden>
           <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
@@ -59,23 +58,31 @@
       </div>
       <p class="sr-only" id="filter-status" role="status"></p>
       <div class="projects">
+        <article class="project" data-category="digital">
+          <img class="project-image project-screenshot" src="./assets/agenda-reserva.webp" width="1280" height="1178" alt="Tela de agendamento do Studio Aurora com serviços, horários disponíveis e resumo da reserva" loading="lazy">
+          <div class="project-caption">
+            <h3>Agenda online · Studio Aurora</h3>
+            <p class="project-category">Design digital · Plataforma de agendamento</p>
+          </div>
+          <p class="project-description">Uma agenda online para negócios que atendem com hora marcada. O cliente escolhe o serviço, o profissional e um horário disponível, com duração e preço visíveis antes de confirmar.</p>
+          <template class="project-case">
+            <h3>Da reserva à gestão da agenda</h3>
+            <p>O cliente recebe um código para consultar ou cancelar a reserva. No painel da empresa, a equipe pode buscar e filtrar reservas, configurar os horários de atendimento e vincular profissionais aos serviços.</p>
+            <figure>
+              <img src="./assets/agenda-painel.webp" width="1280" height="1042" alt="Painel da empresa com indicadores, filtros e duas reservas de demonstração" loading="lazy">
+              <figcaption>Painel de reservas com dados de demonstração.</figcaption>
+            </figure>
+          </template>
+          <button class="project-open" type="button" aria-label="Ver detalhes de Agenda online · Studio Aurora" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
+        </article>
         <article class="project" data-category="3d">
           <img class="project-image" src="./assets/forma-fluida.webp" width="960" height="576" alt="Escultura verde-lima de curvas contínuas sobre um fundo verde-escuro" loading="lazy">
           <div class="project-caption">
             <h3>Forma fluida</h3>
-            <p class="project-category">Modelagem 3D</p>
+            <p class="project-category">Modelagem 3D · Estudo conceitual</p>
           </div>
           <p class="project-description">Exploração de volume e movimento em uma escultura digital. A iluminação lateral destaca as curvas e o contraste entre a peça verde-lima e o fundo escuro.</p>
           <button class="project-open" type="button" aria-label="Ver detalhes de Forma fluida" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
-        </article>
-        <article class="project" data-category="digital">
-          <img class="project-image" src="./assets/interface-em-foco.webp" width="960" height="576" alt="Interface editorial em lilás com fotografia de arquitetura em perspectiva" loading="lazy">
-          <div class="project-caption">
-            <h3>Interface em foco</h3>
-            <p class="project-category">Design digital</p>
-          </div>
-          <p class="project-description">Conceito de site editorial para uma publicação de arquitetura. Uma grade com margens amplas dá espaço às imagens e organiza a hierarquia do conteúdo.</p>
-          <button class="project-open" type="button" aria-label="Ver detalhes de Interface em foco" aria-haspopup="dialog" hidden><span aria-hidden="true">↗</span></button>
         </article>
       </div>
     </section>
@@ -118,6 +125,7 @@
       <p id="dialog-category"></p>
       <h2 id="dialog-title"></h2>
       <p id="dialog-description"></p>
+      <div class="dialog-case" hidden></div>
     </div>
   </dialog>
 </body>
